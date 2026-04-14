@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "186867241187",
+    "project_id": "cloud-test-20de9",
+    "storage_bucket": "cloud-test-20de9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:186867241187:android:6c8235421a8fb198ae75d6",
+        "android_client_info": {
+          "package_name": "com.example.cloud_test"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "186867241187-0d4n68tm1hoob3fqf2aq8e24atjegt8s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBdTyNkzoXFYLUFiYiEt2oMDWic0JxPf5g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "186867241187-0d4n68tm1hoob3fqf2aq8e24atjegt8s.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "186867241187-kfksts5227pkf924pr5ta92nmhrl6p3m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.cloudTest"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
